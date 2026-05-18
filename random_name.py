@@ -10,4 +10,4 @@ with open("names_english.csv", "w", newline="", encoding="utf-8") as file:
     for _ in range(100):
         writer.writerow([fake.first_name(), fake.last_name()])
 
-print("600 имён сохранены в names_english.csv")
+print("100 имён сохранены в names_english.csv")
